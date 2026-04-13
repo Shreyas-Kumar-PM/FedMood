@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0118">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Daily Check-in"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="30dp"
+            android:text="Update your behavioral logs"
+            android:textColor="#BDBDBD" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="#1C142D"
+            app:cardCornerRadius="20dp"
+            app:strokeColor="#FF007F"
+            app:strokeWidth="1dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Mood Score" android:textColor="#FFFFFF" android:textStyle="bold" />
+                <TextView android:id="@+id/txtMoodValue" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="5 / 10" android:textColor="#FF007F" android:textSize="18sp" android:layout_marginTop="4dp"/>
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderMood"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="1.0"
+                    android:valueTo="10.0"
+                    android:value="5.0"
+                    app:thumbColor="#FF007F"
+                    app:trackColorActive="#FF007F" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardBackgroundColor="#1C142D"
+            app:cardCornerRadius="20dp"
+            app:strokeColor="#7E57C2"
+            app:strokeWidth="1dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Sleep Hours" android:textColor="#FFFFFF" android:textStyle="bold" />
+                <TextView android:id="@+id/txtSleepValue" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="7.0 hrs" android:textColor="#7E57C2" android:textSize="18sp" android:layout_marginTop="4dp"/>
+                <com.google.android.material.slider.Slider
+                    android:id="@+id/sliderSleep"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:valueFrom="0.0"
+                    android:valueTo="15.0"
+                    android:value="7.0"
+                    app:thumbColor="#7E57C2"
+                    app:trackColorActive="#7E57C2" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="24dp"
+            app:cardBackgroundColor="#1C142D"
+            app:cardCornerRadius="20dp"
+            app:strokeColor="#26C6DA"
+            app:strokeWidth="1dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="Manual Step Count" android:textColor="#FFFFFF" android:textStyle="bold" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Enter steps (e.g. 8000)"
+                    android:textColorHint="#9E9E9E"
+                    app:boxStrokeColor="#26C6DA"
+                    app:hintTextColor="#26C6DA"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/editSteps"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="number"
+                        android:textColor="#FFFFFF"
+                        android:textSize="18sp"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:text="Sync Biomarkers"
+            app:cornerRadius="20dp"
+            app:backgroundTint="#FF007F"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

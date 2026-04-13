@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0118">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FedMood"
+            android:textColor="#FFFFFF"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Multimodal Mental Health Monitor"
+            android:textColor="#BDBDBD"
+            android:textSize="14sp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/status_bg_outline"
+            android:gravity="center_vertical"
+            android:padding="12dp">
+            <View
+                android:layout_width="12dp"
+                android:layout_height="12dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/green_dot" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Server: Connected"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp" />
+        </LinearLayout>
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardSmartInsights"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="#1C142D"
+            app:cardCornerRadius="20dp"
+            app:strokeColor="#FFB300"
+            app:strokeWidth="2dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="20dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="😐"
+                    android:textSize="45sp" />
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Medium Risk"
+                        android:textColor="#FFFFFF"
+                        android:textSize="22sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="94% confidence"
+                        android:textColor="#9E9E9E" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            app:cardBackgroundColor="#161025"
+            app:cardCornerRadius="16dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="💡 LATEST INSIGHT"
+                    android:textColor="#FFEB3B"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="😴 6h 30m of sleep — below 7 hours. Poor sleep impacts mood."
+                    android:textColor="#FFFFFF"
+                    android:textSize="14sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:columnCount="2"
+            android:alignmentMode="alignMargins">
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardMoodCheckIn"
+                style="@style/DashCard"
+                app:strokeColor="#7E57C2">
+                <LinearLayout style="@style/DashCardContent">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📝" android:textSize="24sp"/>
+                    <TextView style="@style/DashCardTitle" android:text="Mood Check-in"/>
+                    <TextView style="@style/DashCardSub" android:text="Rate your state"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardInsights"
+                style="@style/DashCard"
+                app:strokeColor="#26C6DA">
+                <LinearLayout style="@style/DashCardContent">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🧠" android:textSize="24sp"/>
+                    <TextView style="@style/DashCardTitle" android:text="Smart Insights"/>
+                    <TextView style="@style/DashCardSub" android:text="Analysis &amp; Fatigue"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardEyeFatigue"
+                style="@style/DashCard"
+                app:strokeColor="#FF4081">
+                <LinearLayout style="@style/DashCardContent">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="👁️" android:textSize="24sp"/>
+                    <TextView style="@style/DashCardTitle" android:text="Eye Scan"/>
+                    <TextView style="@style/DashCardSub" android:text="30-sec blink test"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardAIChat"
+                style="@style/DashCard"
+                app:strokeColor="#AB47BC">
+                <LinearLayout style="@style/DashCardContent">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="💬" android:textSize="24sp"/>
+                    <TextView style="@style/DashCardTitle" android:text="AI Chat"/>
+                    <TextView style="@style/DashCardSub" android:text="RAG Wellness Bot"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardTrends"
+                style="@style/DashCard"
+                app:strokeColor="#FFA726">
+                <LinearLayout style="@style/DashCardContent">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="📊" android:textSize="24sp"/>
+                    <TextView style="@style/DashCardTitle" android:text="Trends"/>
+                    <TextView style="@style/DashCardSub" android:text="Weekly patterns"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardFederated"
+                style="@style/DashCard"
+                app:strokeColor="#42A5F5">
+                <LinearLayout style="@style/DashCardContent">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔗" android:textSize="24sp"/>
+                    <TextView style="@style/DashCardTitle" android:text="FL Lab"/>
+                    <TextView style="@style/DashCardSub" android:text="Privacy ML Sync"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardLogout"
+                style="@style/DashCard"
+                app:strokeColor="#EF5350">
+                <LinearLayout style="@style/DashCardContent">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🚪" android:textSize="24sp"/>
+                    <TextView style="@style/DashCardTitle" android:text="Logout" android:textColor="#EF5350"/>
+                    <TextView style="@style/DashCardSub" android:text="Securely end session"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardSleepLab"
+                style="@style/DashCard"
+                app:strokeColor="#7E57C2">
+                <LinearLayout style="@style/DashCardContent">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🌙" android:textSize="24sp"/>
+                    <TextView style="@style/DashCardTitle" android:text="Sleep Lab"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardStepTracker"
+                style="@style/DashCard"
+                app:strokeColor="#42A5F5">
+                <LinearLayout style="@style/DashCardContent">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="👣" android:textSize="24sp"/>
+                    <TextView style="@style/DashCardTitle" android:text="Live Steps"/>
+                    <TextView style="@style/DashCardSub" android:text="Real-time motion scan"/>
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+        </GridLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

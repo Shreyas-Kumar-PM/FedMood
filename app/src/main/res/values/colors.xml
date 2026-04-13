@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="deep_purple">#1A0B2E</color>
+    <color name="glass_card">#2A1B3D</color>
+    <color name="accent_pink">#FF007F</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="holo_purple">#AA66CC</color>
+    <color name="holo_purple_dark">#9933CC</color>
+
+    <color name="bot_bubble">#3D2A5E</color>
+    <color name="text_gray">#BDBDBD</color>
+</resources>
